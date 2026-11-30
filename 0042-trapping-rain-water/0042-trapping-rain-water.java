@@ -8,20 +8,19 @@ class Solution {
             left[i]=Math.max(left[i-1],height[i]);
         }
         int right[]=new int[n];
-        right[n-1]=height[n-1];
+         right[n-1]=height[n-1];
         for(int i=n-2;i>=0;i--)
         {
             right[i]=Math.max(right[i+1],height[i]);
-        }
-        int t;
-        int w=0;
-        for(int i=0;i<n;i++)
-        {
-            t=Math.min(right[i],left[i])-height[i];
-            w+=t;
 
         }
-        return w;
+        int wat=0;
+        for(int i=0;i<n;i++)
+        {
+            wat+=Math.min(left[i],right[i])-height[i];
+
+        }
+        return wat;
         
     }
 }
