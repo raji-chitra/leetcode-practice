@@ -18,6 +18,7 @@
 |  |
 | ------- |
 | [0003-longest-substring-without-repeating-characters](https://github.com/raji-chitra/leetcode-practice/tree/master/0003-longest-substring-without-repeating-characters) |
+| [0005-longest-palindromic-substring](https://github.com/raji-chitra/leetcode-practice/tree/master/0005-longest-palindromic-substring) |
 | [0049-group-anagrams](https://github.com/raji-chitra/leetcode-practice/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/raji-chitra/leetcode-practice/tree/master/0242-valid-anagram) |
 | [0273-integer-to-english-words](https://github.com/raji-chitra/leetcode-practice/tree/master/0273-integer-to-english-words) |
@@ -81,6 +82,7 @@
 ## Dynamic Programming
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/raji-chitra/leetcode-practice/tree/master/0005-longest-palindromic-substring) |
 | [0042-trapping-rain-water](https://github.com/raji-chitra/leetcode-practice/tree/master/0042-trapping-rain-water) |
 | [0118-pascals-triangle](https://github.com/raji-chitra/leetcode-practice/tree/master/0118-pascals-triangle) |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/raji-chitra/leetcode-practice/tree/master/0121-best-time-to-buy-and-sell-stock) |
@@ -89,6 +91,7 @@
 ## Two Pointers
 |  |
 | ------- |
+| [0005-longest-palindromic-substring](https://github.com/raji-chitra/leetcode-practice/tree/master/0005-longest-palindromic-substring) |
 | [0011-container-with-most-water](https://github.com/raji-chitra/leetcode-practice/tree/master/0011-container-with-most-water) |
 | [0015-3sum](https://github.com/raji-chitra/leetcode-practice/tree/master/0015-3sum) |
 | [0031-next-permutation](https://github.com/raji-chitra/leetcode-practice/tree/master/0031-next-permutation) |
@@ -167,4 +170,8 @@
 | [1581-customer-who-visited-but-did-not-make-any-transactions](https://github.com/raji-chitra/leetcode-practice/tree/master/1581-customer-who-visited-but-did-not-make-any-transactions) |
 | [1661-average-time-of-process-per-machine](https://github.com/raji-chitra/leetcode-practice/tree/master/1661-average-time-of-process-per-machine) |
 | [1757-recyclable-and-low-fat-products](https://github.com/raji-chitra/leetcode-practice/tree/master/1757-recyclable-and-low-fat-products) |
+## Manacher
+|  |
+| ------- |
+| [0005-longest-palindromic-substring](https://github.com/raji-chitra/leetcode-practice/tree/master/0005-longest-palindromic-substring) |
 <!---LeetCode Topics End-->
