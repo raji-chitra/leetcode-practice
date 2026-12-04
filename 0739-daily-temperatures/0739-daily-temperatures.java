@@ -1,19 +1,19 @@
 class Solution {
-    public int[] dailyTemperatures(int[] temperatures) {
-        int n = temperatures.length;
-        int ans[] = new int[n];
-        Stack<Integer> stack = new Stack<>();
+    public int[] dailyTemperatures(int[] temp) {
+        int n=temp.length;
+        Stack<Integer>s=new Stack<>();
+        int ans[]=new int[n];
+        for(int i=0;i<n;i++)
+        {
+            while(!s.isEmpty() && temp[i]>temp[s.peek()])
+            {
+                int in=s.pop();
+                ans[in]=i-in;
 
-        for (int i = 0; i < n; i++) {
-            while (!stack.isEmpty() &&
-                   temperatures[i] > temperatures[stack.peek()]) {
-
-                int index = stack.pop();
-                ans[index] = i - index;
             }
-            stack.push(i);
-        }
-
-        return ans;
+            s.push(i);
+        
     }
+    return ans;
+}
 }
