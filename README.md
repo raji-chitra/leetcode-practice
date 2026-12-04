@@ -15,6 +15,7 @@
 | [0217-contains-duplicate](https://github.com/raji-chitra/leetcode-practice/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/raji-chitra/leetcode-practice/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/raji-chitra/leetcode-practice/tree/master/0242-valid-anagram) |
+| [0387-first-unique-character-in-a-string](https://github.com/raji-chitra/leetcode-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0645-set-mismatch](https://github.com/raji-chitra/leetcode-practice/tree/master/0645-set-mismatch) |
 ## String
 |  |
@@ -25,6 +26,7 @@
 | [0049-group-anagrams](https://github.com/raji-chitra/leetcode-practice/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/raji-chitra/leetcode-practice/tree/master/0242-valid-anagram) |
 | [0273-integer-to-english-words](https://github.com/raji-chitra/leetcode-practice/tree/master/0273-integer-to-english-words) |
+| [0387-first-unique-character-in-a-string](https://github.com/raji-chitra/leetcode-practice/tree/master/0387-first-unique-character-in-a-string) |
 ## Sorting
 |  |
 | ------- |
@@ -133,6 +135,7 @@
 | ------- |
 | [0169-majority-element](https://github.com/raji-chitra/leetcode-practice/tree/master/0169-majority-element) |
 | [0229-majority-element-ii](https://github.com/raji-chitra/leetcode-practice/tree/master/0229-majority-element-ii) |
+| [0387-first-unique-character-in-a-string](https://github.com/raji-chitra/leetcode-practice/tree/master/0387-first-unique-character-in-a-string) |
 ## Sliding Window
 |  |
 | ------- |
@@ -189,4 +192,8 @@
 |  |
 | ------- |
 | [0141-linked-list-cycle](https://github.com/raji-chitra/leetcode-practice/tree/master/0141-linked-list-cycle) |
+## Queue
+|  |
+| ------- |
+| [0387-first-unique-character-in-a-string](https://github.com/raji-chitra/leetcode-practice/tree/master/0387-first-unique-character-in-a-string) |
 <!---LeetCode Topics End-->
