@@ -74,6 +74,7 @@
 | [0739-daily-temperatures](https://github.com/raji-chitra/leetcode-practice/tree/master/0739-daily-temperatures) |
 | [1480-running-sum-of-1d-array](https://github.com/raji-chitra/leetcode-practice/tree/master/1480-running-sum-of-1d-array) |
 | [1539-kth-missing-positive-number](https://github.com/raji-chitra/leetcode-practice/tree/master/1539-kth-missing-positive-number) |
+| [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/raji-chitra/leetcode-practice/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 ## Prefix Sum
 |  |
 | ------- |
