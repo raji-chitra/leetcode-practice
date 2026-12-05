@@ -41,6 +41,7 @@
 | [0242-valid-anagram](https://github.com/raji-chitra/leetcode-practice/tree/master/0242-valid-anagram) |
 | [0455-assign-cookies](https://github.com/raji-chitra/leetcode-practice/tree/master/0455-assign-cookies) |
 | [0645-set-mismatch](https://github.com/raji-chitra/leetcode-practice/tree/master/0645-set-mismatch) |
+| [2165-smallest-value-of-the-rearranged-number](https://github.com/raji-chitra/leetcode-practice/tree/master/2165-smallest-value-of-the-rearranged-number) |
 ## Array
 |  |
 | ------- |
@@ -113,6 +114,7 @@
 | [0012-integer-to-roman](https://github.com/raji-chitra/leetcode-practice/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/raji-chitra/leetcode-practice/tree/master/0048-rotate-image) |
 | [0273-integer-to-english-words](https://github.com/raji-chitra/leetcode-practice/tree/master/0273-integer-to-english-words) |
+| [2165-smallest-value-of-the-rearranged-number](https://github.com/raji-chitra/leetcode-practice/tree/master/2165-smallest-value-of-the-rearranged-number) |
 ## Binary Search
 |  |
 | ------- |
