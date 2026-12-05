@@ -6,8 +6,8 @@ class Solution {
             int a=nums[i];
             int b=nums[i+1];
             int c=nums[i+2];
-            //int s=b/2.0;
-            if((a+c)==b/2.0)
+            double s=b/2.0;
+            if((a+c)==s)
             {
                 count++;
 
