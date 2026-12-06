@@ -23,6 +23,7 @@
 | [0003-longest-substring-without-repeating-characters](https://github.com/raji-chitra/leetcode-practice/tree/master/0003-longest-substring-without-repeating-characters) |
 | [0005-longest-palindromic-substring](https://github.com/raji-chitra/leetcode-practice/tree/master/0005-longest-palindromic-substring) |
 | [0012-integer-to-roman](https://github.com/raji-chitra/leetcode-practice/tree/master/0012-integer-to-roman) |
+| [0020-valid-parentheses](https://github.com/raji-chitra/leetcode-practice/tree/master/0020-valid-parentheses) |
 | [0049-group-anagrams](https://github.com/raji-chitra/leetcode-practice/tree/master/0049-group-anagrams) |
 | [0242-valid-anagram](https://github.com/raji-chitra/leetcode-practice/tree/master/0242-valid-anagram) |
 | [0273-integer-to-english-words](https://github.com/raji-chitra/leetcode-practice/tree/master/0273-integer-to-english-words) |
@@ -152,6 +153,7 @@
 ## Stack
 |  |
 | ------- |
+| [0020-valid-parentheses](https://github.com/raji-chitra/leetcode-practice/tree/master/0020-valid-parentheses) |
 | [0042-trapping-rain-water](https://github.com/raji-chitra/leetcode-practice/tree/master/0042-trapping-rain-water) |
 | [0739-daily-temperatures](https://github.com/raji-chitra/leetcode-practice/tree/master/0739-daily-temperatures) |
 ## Monotonic Stack
@@ -199,4 +201,8 @@
 |  |
 | ------- |
 | [0387-first-unique-character-in-a-string](https://github.com/raji-chitra/leetcode-practice/tree/master/0387-first-unique-character-in-a-string) |
+## Bracket Sequences
+|  |
+| ------- |
+| [0020-valid-parentheses](https://github.com/raji-chitra/leetcode-practice/tree/master/0020-valid-parentheses) |
 <!---LeetCode Topics End-->
