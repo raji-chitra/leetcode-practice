@@ -75,6 +75,7 @@
 | [0739-daily-temperatures](https://github.com/raji-chitra/leetcode-practice/tree/master/0739-daily-temperatures) |
 | [1480-running-sum-of-1d-array](https://github.com/raji-chitra/leetcode-practice/tree/master/1480-running-sum-of-1d-array) |
 | [1539-kth-missing-positive-number](https://github.com/raji-chitra/leetcode-practice/tree/master/1539-kth-missing-positive-number) |
+| [1672-richest-customer-wealth](https://github.com/raji-chitra/leetcode-practice/tree/master/1672-richest-customer-wealth) |
 | [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/raji-chitra/leetcode-practice/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 ## Prefix Sum
 |  |
@@ -88,6 +89,7 @@
 | [0054-spiral-matrix](https://github.com/raji-chitra/leetcode-practice/tree/master/0054-spiral-matrix) |
 | [0073-set-matrix-zeroes](https://github.com/raji-chitra/leetcode-practice/tree/master/0073-set-matrix-zeroes) |
 | [0074-search-a-2d-matrix](https://github.com/raji-chitra/leetcode-practice/tree/master/0074-search-a-2d-matrix) |
+| [1672-richest-customer-wealth](https://github.com/raji-chitra/leetcode-practice/tree/master/1672-richest-customer-wealth) |
 ## Dynamic Programming
 |  |
 | ------- |
