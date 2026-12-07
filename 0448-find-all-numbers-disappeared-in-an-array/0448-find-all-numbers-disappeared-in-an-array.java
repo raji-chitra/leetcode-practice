@@ -1,7 +1,7 @@
 class Solution {
     public List<Integer> findDisappearedNumbers(int[] nums) {
         HashSet<Integer>set=new HashSet<>();
-        List<Integer>ans=new ArrayList<>();
+        List<Integer>l=new ArrayList<>();
         for(int num:nums)
         {
             set.add(num);
@@ -10,10 +10,10 @@ class Solution {
         {
             if(!set.contains(i))
             {
-                ans.add(i);
+                l.add(i);
             }
         }
-        return ans;
+        return l;
         
     }
 }
