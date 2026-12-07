@@ -15,6 +15,7 @@
 | [0217-contains-duplicate](https://github.com/raji-chitra/leetcode-practice/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/raji-chitra/leetcode-practice/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/raji-chitra/leetcode-practice/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/raji-chitra/leetcode-practice/tree/master/0268-missing-number) |
 | [0387-first-unique-character-in-a-string](https://github.com/raji-chitra/leetcode-practice/tree/master/0387-first-unique-character-in-a-string) |
 | [0645-set-mismatch](https://github.com/raji-chitra/leetcode-practice/tree/master/0645-set-mismatch) |
 ## String
@@ -40,6 +41,7 @@
 | [0217-contains-duplicate](https://github.com/raji-chitra/leetcode-practice/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/raji-chitra/leetcode-practice/tree/master/0229-majority-element-ii) |
 | [0242-valid-anagram](https://github.com/raji-chitra/leetcode-practice/tree/master/0242-valid-anagram) |
+| [0268-missing-number](https://github.com/raji-chitra/leetcode-practice/tree/master/0268-missing-number) |
 | [0455-assign-cookies](https://github.com/raji-chitra/leetcode-practice/tree/master/0455-assign-cookies) |
 | [0645-set-mismatch](https://github.com/raji-chitra/leetcode-practice/tree/master/0645-set-mismatch) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/raji-chitra/leetcode-practice/tree/master/2165-smallest-value-of-the-rearranged-number) |
@@ -69,6 +71,7 @@
 | [0217-contains-duplicate](https://github.com/raji-chitra/leetcode-practice/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/raji-chitra/leetcode-practice/tree/master/0229-majority-element-ii) |
 | [0238-product-of-array-except-self](https://github.com/raji-chitra/leetcode-practice/tree/master/0238-product-of-array-except-self) |
+| [0268-missing-number](https://github.com/raji-chitra/leetcode-practice/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/raji-chitra/leetcode-practice/tree/master/0287-find-the-duplicate-number) |
 | [0455-assign-cookies](https://github.com/raji-chitra/leetcode-practice/tree/master/0455-assign-cookies) |
 | [0645-set-mismatch](https://github.com/raji-chitra/leetcode-practice/tree/master/0645-set-mismatch) |
@@ -118,6 +121,7 @@
 | ------- |
 | [0012-integer-to-roman](https://github.com/raji-chitra/leetcode-practice/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/raji-chitra/leetcode-practice/tree/master/0048-rotate-image) |
+| [0268-missing-number](https://github.com/raji-chitra/leetcode-practice/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/raji-chitra/leetcode-practice/tree/master/0273-integer-to-english-words) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/raji-chitra/leetcode-practice/tree/master/2165-smallest-value-of-the-rearranged-number) |
 ## Binary Search
@@ -126,11 +130,13 @@
 | [0033-search-in-rotated-sorted-array](https://github.com/raji-chitra/leetcode-practice/tree/master/0033-search-in-rotated-sorted-array) |
 | [0074-search-a-2d-matrix](https://github.com/raji-chitra/leetcode-practice/tree/master/0074-search-a-2d-matrix) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/raji-chitra/leetcode-practice/tree/master/0153-find-minimum-in-rotated-sorted-array) |
+| [0268-missing-number](https://github.com/raji-chitra/leetcode-practice/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/raji-chitra/leetcode-practice/tree/master/0287-find-the-duplicate-number) |
 | [1539-kth-missing-positive-number](https://github.com/raji-chitra/leetcode-practice/tree/master/1539-kth-missing-positive-number) |
 ## Bit Manipulation
 |  |
 | ------- |
+| [0268-missing-number](https://github.com/raji-chitra/leetcode-practice/tree/master/0268-missing-number) |
 | [0287-find-the-duplicate-number](https://github.com/raji-chitra/leetcode-practice/tree/master/0287-find-the-duplicate-number) |
 | [0645-set-mismatch](https://github.com/raji-chitra/leetcode-practice/tree/master/0645-set-mismatch) |
 ## Divide and Conquer
