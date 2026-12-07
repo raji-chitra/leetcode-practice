@@ -76,6 +76,7 @@
 | [1480-running-sum-of-1d-array](https://github.com/raji-chitra/leetcode-practice/tree/master/1480-running-sum-of-1d-array) |
 | [1539-kth-missing-positive-number](https://github.com/raji-chitra/leetcode-practice/tree/master/1539-kth-missing-positive-number) |
 | [1672-richest-customer-wealth](https://github.com/raji-chitra/leetcode-practice/tree/master/1672-richest-customer-wealth) |
+| [1929-concatenation-of-array](https://github.com/raji-chitra/leetcode-practice/tree/master/1929-concatenation-of-array) |
 | [3392-count-subarrays-of-length-three-with-a-condition](https://github.com/raji-chitra/leetcode-practice/tree/master/3392-count-subarrays-of-length-three-with-a-condition) |
 ## Prefix Sum
 |  |
@@ -176,6 +177,7 @@
 |  |
 | ------- |
 | [0054-spiral-matrix](https://github.com/raji-chitra/leetcode-practice/tree/master/0054-spiral-matrix) |
+| [1929-concatenation-of-array](https://github.com/raji-chitra/leetcode-practice/tree/master/1929-concatenation-of-array) |
 ## Database
 |  |
 | ------- |
