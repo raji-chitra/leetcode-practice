@@ -124,6 +124,7 @@
 | [0009-palindrome-number](https://github.com/raji-chitra/leetcode-practice/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/raji-chitra/leetcode-practice/tree/master/0012-integer-to-roman) |
 | [0048-rotate-image](https://github.com/raji-chitra/leetcode-practice/tree/master/0048-rotate-image) |
+| [0050-powx-n](https://github.com/raji-chitra/leetcode-practice/tree/master/0050-powx-n) |
 | [0268-missing-number](https://github.com/raji-chitra/leetcode-practice/tree/master/0268-missing-number) |
 | [0273-integer-to-english-words](https://github.com/raji-chitra/leetcode-practice/tree/master/0273-integer-to-english-words) |
 | [2165-smallest-value-of-the-rearranged-number](https://github.com/raji-chitra/leetcode-practice/tree/master/2165-smallest-value-of-the-rearranged-number) |
@@ -176,6 +177,7 @@
 ## Recursion
 |  |
 | ------- |
+| [0050-powx-n](https://github.com/raji-chitra/leetcode-practice/tree/master/0050-powx-n) |
 | [0273-integer-to-english-words](https://github.com/raji-chitra/leetcode-practice/tree/master/0273-integer-to-english-words) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
